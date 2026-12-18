@@ -1238,7 +1238,14 @@ function newPax(forceRich=false){
     if(rm){    
       const vipKey=Math.round(p[0])+':'+Math.round(p[1])+':'+Math.floor(tm);    
       announcedVipKey=vipKey;    
-      rm.presence({vipAlert:vipKey,vipX:Math.round(p[0]),vipZ:Math.round(p[1]),vipBy:name}).catch(()=>{});    
+      rm.presence({  
+  n: name, md: mode, ch: charId, of: onFoot ? 1 : 0, st: st,  
+  cr: st === 1 ? (paxRich ? 1 : 0) : 0,  
+  x: +car.x.toFixed(1), z: +car.z.toFixed(1), r: +car.r.toFixed(2),  
+  wx: +footPos.x.toFixed(1), wz: +footPos.z.toFixed(1), wr: +footPos.r.toFixed(2),  
+  m: Math.round(money), f: fishCount,  
+  vipAlert: announcedVipKey  
+}).catch(()=>{});    
     }    
   }else{    
     say(P.sea?'**في** **سمكة** **في** **البحر**! **قرّب** **بالجيت** **سكي** **عشان** **تنط** **عليك** 🐟':'**في** **زبون** **مستني** **في** **المنطقة**! **اقف** **جنبه** **يمشي** **لحد** **عربيتك**.');    
