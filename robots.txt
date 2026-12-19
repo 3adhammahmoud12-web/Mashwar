@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://3adhammahmoud12-web.github.io/Mashwar/sitemap.xml
