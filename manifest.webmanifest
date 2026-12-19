@@ -1,6 +1,8 @@
 {
   "name": "مشوار",
   "short_name": "مشوار",
+  "id": "./Mashwar5.html",
+  "scope": "./",
   "start_url": "./Mashwar5.html",
   "display": "standalone",
   "background_color": "#1b1f27",
